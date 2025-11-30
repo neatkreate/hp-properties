@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Details | HeavenPoint Properties</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo-container">
+      <img src="assets/images/logo.png" alt="HeavenPoint Logo" class="logo" />
+      <h1 class="site-name">HeavenPoint Properties</h1>
+    </div>
+    <nav class="navbar">
+      <button id="hamburger" class="hamburger" aria-controls="navLinks" aria-expanded="false">☰</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Listings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Property Hero -->
+  <section class="hero property-hero">
+    <div class="hero-overlay">
+      <h2 id="propertyTitle">Property Title</h2>
+      <p id="propertyStats">Price · Beds · Baths · Garage</p>
+    </div>
+  </section>
+
+  <!-- Property Details -->
+  <section class="property-details">
+    <div class="container">
+      <div class="details-grid">
+        
+        <!-- Image Gallery -->
+        <div class="gallery">
+          <img id="mainImage" src="" alt="Property Image" />
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+
+        <!-- Info -->
+        <div class="info">
+          <h3>Property Overview</h3>
+          <p id="propertyOverview"></p>
+
+          <h3>Key Features</h3>
+          <ul class="features-list" id="featuresList"></ul>
+
+          <h3>Price</h3>
+          <p class="price" id="propertyPrice"></p>
+
+          <!-- WhatsApp CTA -->
+          <a id="whatsappLink" target="_blank" class="cta-button whatsapp-button">
+            <i class="fab fa-whatsapp"></i> Reserve via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 HeavenPoint Properties. All rights reserved.</p>
+  </footer>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/property.js"></script>
+</body>
+</html>
